@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="API Full Regression Suite" verbose="2">
+    <test name="All API Regression Scenarios">
+        <packages>
+            <package name="com.sdet.api.tests.auth"/>
+            <package name="com.sdet.api.tests.booking"/>
+        </packages>
+    </test>
+</suite>

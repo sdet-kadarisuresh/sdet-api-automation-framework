@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="API Parallel Suite" parallel="classes" thread-count="4" verbose="2">
+    <test name="Parallel Microservices Execution">
+        <classes>
+            <class name="com.sdet.api.tests.auth.AuthTests"/>
+            <class name="com.sdet.api.tests.booking.CreateBookingTests"/>
+            <class name="com.sdet.api.tests.booking.GetBookingTests"/>
+            <class name="com.sdet.api.tests.booking.UpdateBookingTests"/>
+            <class name="com.sdet.api.tests.booking.DeleteBookingTests"/>
+        </classes>
+    </test>
+</suite>
